@@ -1,0 +1,5 @@
+# Local tools & dependencies
+.bin/
+node_modules/
+dist/
+.DS_Store

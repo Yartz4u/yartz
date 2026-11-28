@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Emil Kowalski custom motion tokens */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 220ms;
+  
+  /* Tokens Reales YARTZ Figma */
+  --color-main-60-1: #E3E4E8;
+  --color-main-60-2: #002834;
+  --color-main-30-1: #36454F;
+  --color-main-30-2: #383F45;
+
+  --color-accent-1: #0C586D;
+  --color-accent-2: #086B82;
+  --color-accent-3: #0087A1;
+
+  --color-neutral-95: #E2E7E9;
+  --color-neutral-90: #CED4D5;
+  --color-neutral-80: #B9C0C2;
+  --color-neutral-70: #A5ACAF;
+  --color-neutral-50: #677275;
+  --color-neutral-30: #3E4A4F;
+  --color-neutral-20: #2A373B;
+  --color-neutral-10: #152328;
+  --color-neutral-05: #0D1416;
+
+  --color-error: #E61C1F;
+  --color-error-2: #A62626;
+  --color-warning: #F2BD01;
+  --color-warning-2: #D49900;
+  --color-info: #45B1E8;
+  --color-info-2: #0C7CBB;
+  --color-success: #09A04E;
+  --color-success-2: #0A8E47;
+
+  --gradient-1: linear-gradient(135deg, #0C586D 10%, #36454F 100%);
+  --gradient-2: linear-gradient(135deg, #086B82 0%, #0C586D 100%);
+  --gradient-3: linear-gradient(135deg, #36454F 0%, #152328 100%);
+  --gradient-4: linear-gradient(135deg, #002834 0%, #CED4D5 100%);
+}
+
+/* Micro-interactions & Polish */
+.emil-press {
+  transition: transform var(--duration-fast) var(--ease-out), opacity var(--duration-fast) var(--ease-out);
+}
+
+.emil-press:active {
+  transform: scale(0.97);
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(103, 114, 117, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(103, 114, 117, 0.5);
+}
+
+/* Subtle selection */
+::selection {
+  background: rgba(12, 88, 109, 0.25);
+  color: #0C586D;
+}
